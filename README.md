@@ -1,0 +1,1 @@
+# speedcubingturkiye-canli-sonuc
